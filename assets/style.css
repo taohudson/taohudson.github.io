@@ -7,6 +7,111 @@
    RESET
    --------------------------------------------------------- */
 
+/* =================================
+   AVENIR FONT FAMILY
+================================= */
+
+/* AVENIR LIGHT */
+@font-face {
+  font-family: "Avenir";
+  src: url("/assets/fonts/avenir/Avenir-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Avenir";
+  src: url("/assets/fonts/avenir/Avenir-LightOblique.otf") format("opentype");
+  font-weight: 300;
+  font-style: oblique;
+  font-display: swap;
+}
+
+/* AVENIR ROMAN */
+@font-face {
+  font-family: "Avenir";
+  src: url("/assets/fonts/avenir/Avenir-Roman.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Avenir";
+  src: url("/assets/fonts/avenir/Avenir-Oblique.otf") format("opentype");
+  font-weight: 400;
+  font-style: oblique;
+  font-display: swap;
+}
+
+/* AVENIR MEDIUM */
+@font-face {
+  font-family: "Avenir";
+  src: url("/assets/fonts/avenir/Avenir-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Avenir";
+  src: url("/assets/fonts/avenir/Avenir-MediumOblique.otf") format("opentype");
+  font-weight: 500;
+  font-style: oblique;
+  font-display: swap;
+}
+
+/* AVENIR HEAVY */
+@font-face {
+  font-family: "Avenir";
+  src: url("/assets/fonts/avenir/Avenir-Heavy.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Avenir";
+  src: url("/assets/fonts/avenir/Avenir-HeavyOblique.otf") format("opentype");
+  font-weight: 800;
+  font-style: oblique;
+  font-display: swap;
+}
+
+/* AVENIR BLACK */
+@font-face {
+  font-family: "Avenir";
+  src: url("/assets/fonts/avenir/Avenir-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Avenir";
+  src: url("/assets/fonts/avenir/Avenir-BlackOblique.otf") format("opentype");
+  font-weight: 900;
+  font-style: oblique;
+  font-display: swap;
+}
+
+/* AVENIR BOOK */
+@font-face {
+  font-family: "Avenir Book";
+  src: url("/assets/fonts/avenir/Avenir-Book.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Avenir Book";
+  src: url("/assets/fonts/avenir/Avenir-BookOblique.otf") format("opentype");
+  font-weight: 400;
+  font-style: oblique;
+  font-display: swap;
+}
 * {
     box-sizing: border-box;
 }
