@@ -924,4 +924,22 @@ text-transform: uppercase;
     padding: 30px 20px 60px;
   }
 }
-   
+
+   /* NAVIGATION TYPOGRAPHY */
+
+.navigation a {
+  font-family: "Avenir", sans-serif;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+.navigation a.active {
+  font-weight: 800;
+  border-bottom: none;
+  text-decoration: none;
+}
+
+.navigation a.active::after {
+  display: none;
+  content: none;
+}
