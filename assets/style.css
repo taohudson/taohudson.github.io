@@ -993,9 +993,13 @@ text-transform: uppercase;
 }
 
 .project-card-info {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
   width: 100%;
   max-width: 90%;
+  height: 100%;
   margin: 0 auto;
 }
 
