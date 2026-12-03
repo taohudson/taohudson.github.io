@@ -945,3 +945,122 @@ text-transform: uppercase;
   display: none;
   content: none;
 }
+
+/* =================================
+   SELECTED PROJECT VIDEO CARDS
+================================= */
+
+.project-card {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  border: none;
+  background: #000000;
+  overflow: hidden;
+  cursor: pointer;
+  text-align: left;
+  color: #ffffff;
+  font-family: "Avenir", sans-serif;
+}
+
+.project-thumbnail {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.45s ease;
+}
+
+.project-card-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 26px;
+  box-sizing: border-box;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.02) 15%,
+    rgba(0, 0, 0, 0.88) 100%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.project-card-info {
+  display: block;
+  max-width: 90%;
+}
+
+.project-card-title {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.project-card-credits {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.project-card-play {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 58px;
+  height: 58px;
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  color: #ffffff;
+  font-size: 20px;
+  padding-left: 3px;
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.project-card:hover .project-card-overlay {
+  opacity: 1;
+}
+
+.project-card:hover .project-thumbnail {
+  transform: scale(1.035);
+}
+
+.project-card:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 4px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .project-card-overlay {
+    opacity: 1;
+    padding: 14px;
+  }
+
+  .project-card-title {
+    font-size: 14px;
+    margin-bottom: 5px;
+  }
+
+  .project-card-credits {
+    font-size: 10px;
+    line-height: 1.5;
+  }
+
+  .project-card-play {
+    width: 44px;
+    height: 44px;
+    font-size: 16px;
+  }
+}
