@@ -977,15 +977,16 @@ text-transform: uppercase;
   position: absolute;
   inset: 0;
   display: flex;
-  align-items: flex-end;
+  flex-direction: column;
+  align-items: stretch;
   justify-content: center;
-  text-align: center;
   padding: 26px;
   box-sizing: border-box;
   background: linear-gradient(
     180deg,
-    rgba(0, 0, 0, 0.02) 15%,
-    rgba(0, 0, 0, 0.88) 100%
+    rgba(0, 0, 0, 0.35) 0%,
+    rgba(0, 0, 0, 0.05) 35%,
+    rgba(0, 0, 0, 0.85) 100%
   );
   opacity: 0;
   transition: opacity 0.3s ease;
