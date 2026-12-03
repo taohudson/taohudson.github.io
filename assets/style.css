@@ -991,7 +991,9 @@ text-transform: uppercase;
 
 .project-card-info {
   display: block;
+  width: 100%;
   max-width: 90%;
+  margin: 0 auto;
 }
 
 .project-card-title {
