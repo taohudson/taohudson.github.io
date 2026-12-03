@@ -1005,6 +1005,8 @@ text-transform: uppercase;
 
 .project-card-title {
   display: block;
+  width: 100%;
+  text-align: center;
   margin-bottom: 10px;
   font-size: 17px;
   font-weight: 800;
