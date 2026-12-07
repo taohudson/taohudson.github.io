@@ -1142,3 +1142,13 @@ text-transform: uppercase;
   font-family: "Avenir", sans-serif;
   font-weight: 800;
 }
+
+/* MOBILE LOGO SIZE */
+
+@media (max-width: 700px) {
+  .site-logo {
+    width: 260px;
+    max-width: 80%;
+    height: auto;
+  }
+}
