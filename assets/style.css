@@ -541,7 +541,7 @@ text-transform: uppercase;
 @media (max-width: 768px) {
     .still-row {
         width: 100%;
-        margin: 0 auto 20px;
+        margin: 0 auto 8px;
     }
 
     .stills {
