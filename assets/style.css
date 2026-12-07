@@ -1130,3 +1130,15 @@ text-transform: uppercase;
     font-size: 30px;
   }
 }
+
+/* FOOTER TYPOGRAPHY */
+
+.footer {
+  font-family: "Avenir", sans-serif;
+  font-weight: 400;
+}
+
+.footer-location strong {
+  font-family: "Avenir", sans-serif;
+  font-weight: 800;
+}
